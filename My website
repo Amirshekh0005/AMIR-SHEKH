@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Amir Shekh for personality development, English speaking, and motivational guidance.">
+    <meta name="keywords" content="Amir Shekh, personality development, English speaking, motivational speaker, contact">
+    <meta name="author" content="Amir Shekh">
+    <title>Amir Shekh - Contact</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            text-align: center;
+            background-color: #f5f5f5;
+            padding: 50px;
+        }
+        h1 {
+            color: #333;
+        }
+        p {
+            font-size: 18px;
+            color: #555;
+        }
+        .phone {
+            font-size: 22px;
+            color: #007BFF;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <h1>Welcome to Amir Shekh's Website</h1>
+    <p>Motivational Speaker | Personality Development | English Speaking Coach</p>
+    <p>Contact Number:</p>
+    <p class="phone">6389326098</p>
+</body>
+</html>
